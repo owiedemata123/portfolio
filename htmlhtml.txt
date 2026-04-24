@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Louis Mari R. Demata - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Louis Mari R. Demata</h1>
+    <p>Aspiring Web Developer</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am Louis Mari R. Demata, a student passionate about web development, learning HTML, CSS, and PHP.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>PHP</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <form action="contact.php" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required><br>
+        <input type="email" name="email" placeholder="Your Email" required><br>
+        <textarea name="message" placeholder="Message"></textarea><br>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+</body>
+</html>
